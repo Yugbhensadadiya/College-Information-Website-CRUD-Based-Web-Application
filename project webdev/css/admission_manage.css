@@ -1,0 +1,86 @@
+body {
+    background: #f6f8fa;
+    font-family: 'Segoe UI', 'Roboto', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+}
+
+h2 {
+    text-align: center;
+    color: #22223b;
+    margin-top: 40px;
+    margin-bottom: 24px;
+    letter-spacing: 1px;
+}
+
+.manage-container {
+    max-width: 400px;
+    margin: 40px auto 0 auto;
+    background: #fff;
+    border-radius: 14px;
+    box-shadow: 0 4px 24px rgba(34, 34, 59, 0.08);
+    padding: 32px 28px 24px 28px;
+    text-align: center;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 24px 0;
+}
+
+ul li {
+    margin: 18px 0;
+}
+
+ul li a {
+    display: block;
+    background: #f1f5fb;
+    padding: 14px 0;
+    border-radius: 7px;
+    font-size: 1.08rem;
+    color: #4f8cff;
+    font-weight: 500;
+    box-shadow: 0 1px 4px rgba(79,140,255,0.04);
+    text-decoration: none;
+    transition: background 0.2s, color 0.2s;
+}
+
+ul li a:hover {
+    background: #4f8cff;
+    color: #fff;
+}
+
+a[href="dashboard.php"] {
+    display: inline-block;
+    margin-top: 10px;
+    background: #f1f5fb;
+    color: #22223b;
+    border-radius: 5px;
+    padding: 8px 18px;
+    font-weight: 600;
+    border: 1px solid #e0e0e0;
+    text-decoration: none;
+    transition: background 0.2s, color 0.2s;
+}
+
+a[href="dashboard.php"]:hover {
+    background: #4f8cff;
+    color: #fff;
+    border-color: #4f8cff;
+}
+
+@media (max-width: 600px) {
+    .manage-container {
+        max-width: 97vw;
+        padding: 18px 4vw 18px 4vw;
+    }
+    h2 {
+        font-size: 1.2rem;
+    }
+    ul li a {
+        font-size: 1rem;
+        padding: 12px 0;
+    }
+}

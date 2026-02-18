@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Charusat University</title>
+    <link rel="stylesheet" href="index.css">
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body  */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6fa;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #002147;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+}
+
+#headingpart {
+    position: static;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+#headingpart img {
+    height: 80px;
+    border-radius: 10px;
+}
+
+#heading h1 {
+    font-size: 35px;
+}
+
+/* Navigation */
+nav {
+    background-color: #0056a1;
+    padding: 10px 0;
+    text-align: center;
+    position: static;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: bold;
+    transition: color 0.5s;
+}
+
+nav a:hover {
+    color: #ffc107;
+}
+
+/* Paragraph  */
+#para {
+    padding: 30px;
+    text-align: center;
+    background-color: #ffffff;
+    margin: 30px auto;
+    max-width: 900px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+#paragraph {
+    font-size: 18px;
+    font-style: italic;
+}
+#para h2 {
+    font-size: 26px;
+    text-align: center;
+    padding-bottom: 30px;
+    font-style: italic;
+    transition: all 0.4s ease-in-out;
+    cursor: pointer;
+}
+
+#para h2:hover {
+    font-size: 28px;
+    text-shadow: 3px 3px 10px rgba(0, 0, 0, 0.6);
+    color: #002934;
+}
+
+/* About  */
+
+
+.about-section h2 {
+    color: #002147;
+    margin-bottom: 40px;
+    border-left: 6px solid #0056a1;
+    padding-left: 10px;
+}
+
+.about-section h3 {
+    color: #0056a1;
+    margin-top: 20px;
+}
+
+ .about-section p, .about-section ul { 
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.about-section ul {
+    padding-left: 20px;
+}
+
+.about-section li {
+    margin-bottom: 8px;
+}
+#notes{
+    margin-top: 70px;
+}
+/* Footer */
+footer {
+    background-color: #002147;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    font-size: 14px;
+}
+/* Video Section */
+ .video-section {
+    background-color: #ffffff;
+    padding: 30px;
+    margin: 30px auto;
+    max-width: 900px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    
+}
+
+.video-section h2 {
+    color: #002147;
+    margin-bottom: 20px;
+    border-left: 6px solid #0056a1;
+    padding-left: 10px;
+    text-align: left;
+}
+
+.video-wrapper {
+    position: relative;
+    padding-bottom: 56.25%; 
+    height: 0;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.2);
+}
+
+.video-wrapper iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+} 
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <div id="headingpart" border="black">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAR7BjpIYDMwtHcmG9uYsNeP5H1RUzRixPusTAx8ttt1zMa45rvHIsJjdd4fH5QE2oxg4&usqp=CAU" alt="Charusat Campus Image">
+            <div id="heading"><h1>My College Portal - Charusat University</h1></div>
+        </div>
+    </header>   
+
+    <hr>
+
+    <nav>
+        <a href="about.html">About</a> |
+        <a href="department.html">Institues</a> |
+        <a href="courses.html">Courses</a> |    
+        <a href="facilities.html">Facilities</a> |
+        <a href="admission.html">Admission</a> |
+        <a href="event.html">Events</a> |
+        <a href="placements.html">Placement Cell</a> |
+        <a href="contact us.html">contact us</a>
+        
+    </nav>
+
+    <hr>
+
+    <main>
+        
+        <section>
+            <div id="para">
+                <div id="cotation">
+                    <h2>"Choose CHARUSAT choose SUCCESS"</h2>
+                </div>
+                
+                <p id="paragraph">
+                    “Intelligence with Character is the true goal of Education. Knowledge gives humility, from humility, one attains Character. The highest education is that which makes our life in harmony with all existence. In this context, CHARUSAT as a University has been quite distinct from day one. It strives to make Charotar – the Land of Sardar Patel – the Global Education Hub through knowledge creation, augmentation, and dissemination… CHARUSAT continually strives to focus on the future with an entrepreneurial spirit.”
+                </p>
+            </div>
+        </section>
+
+        <div class="about-section">
+            <div class="video-section">
+                <h2>🎥 Campus Tour Video</h2>
+                <div class="video-wrapper">
+                <iframe width="560" height="315"
+                    src="https://www.youtube.com/embed/bUtUPEGicC4?si=tN9BivHwRVGEmXe2&amp;start=28"
+                    title="YouTube video player" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen>
+                </iframe>
+            </div>
+            <div id="notes">
+                <h2>Glimp's of CHARUSAT University</h2>
+
+                <h3>🎯 Mission</h3>
+                <p>To serve society by striving to transform it through creation, augmentation, dissemination, and perpetuation of knowledge.</p>
+
+                <h3>👁️‍🗨️ Vision</h3>
+                <p>To become a dynamic global institution in knowledge creation and dissemination and to evolve into a center of excellence in education, research, and innovation.</p>
+
+                <h3>📖 History</h3>
+                <p>Charotar University of Science and Technology (CHARUSAT) was established under the Gujarat State Act No. 8 of 2009. It originated from the Charotar Moti Sattavis Patidar Kelavani Mandal, a non-profit trust founded in 1994. Located in Changa, Anand district, CHARUSAT has grown to become a leading institution in Gujarat.</p>
+
+                <h3>🏅 Accreditation & Rankings</h3>
+                <ul>
+                    <li>NAAC ‘A+’ Accredited (National Assessment and Accreditation Council)</li>
+                    <li>UGC Approved (Under Section 22 of UGC Act, 1956)</li>
+                    <li>Recognized as a Center of Excellence by the Government of Gujarat</li>
+                    <li>Ranked among top private universities in Gujarat</li>
+                </ul>
+            </div>
+        </div>
+
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>&copy; 2025 Charusat University | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>

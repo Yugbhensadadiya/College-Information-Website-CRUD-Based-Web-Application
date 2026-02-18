@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en"> 
+<head> 
+  <meta charset="UTF-8"> 
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+  <title>Login Page</title> 
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet"> 
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"> 
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Roboto', sans-serif;
+      background: linear-gradient(to right, #002147, #0056a1); 
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      color: #333;
+    }
+
+    .login-container {
+      background-color: #ffffff;
+      padding: 40px;
+      border-radius: 15px;
+      box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+      width: 100%;
+      max-width: 400px;
+      text-align: center;
+    }
+
+    .login-form h2 {
+      font-size: 2.2em;
+      margin-bottom: 10px;
+      color: #002147;
+    }
+
+    .login-form p {
+      font-size: 1.1em;
+      color: #666;
+      margin-bottom: 30px;
+    }
+
+    .input-group {
+      position: relative;
+      margin-bottom: 25px;
+    }
+
+    .input-group i {
+      position: absolute;
+      left: 15px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: #888;
+      font-size: 1.1em;
+    }
+
+    .input-group input {
+      width: 100%;
+      padding: 15px 15px 15px 45px; 
+      border: 1px solid #ddd; 
+      border-radius: 8px;
+      font-size: 1em;
+      outline: none;
+      transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .input-group input:focus {
+      border-color: #0056a1;
+      box-shadow: 0 0 8px rgba(0, 86, 161, 0.2);
+    }
+
+    .remember-me {
+      display: flex;
+      font-size: 0.95em;
+      margin-bottom: 25px;
+    }
+
+    .remember-me input[type="checkbox"] {
+      margin-right: 8px;
+      accent-color: #0056a1;
+    }
+
+    .remember-me label {
+      color: #555;
+      cursor: pointer;
+    }
+
+    #strengthMessage {
+      text-align: left;
+      padding-top: 7px;
+      padding-left: 10px;
+    }
+
+    .forgot-password {
+      color: #0056a1;
+      padding-left: 60px;
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+
+    .forgot-password:hover {
+      color: #003a6e;
+      text-decoration: underline;
+    }
+
+    .login-button {
+      width: 100%;
+      padding: 15px;
+      background-color: #ffc107; 
+      color: #002147;
+      border: none;
+      border-radius: 8px;
+      font-size: 1.2em;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+      box-shadow: 0 5px 15px rgba(255, 193, 7, 0.3);
+      text-decoration: none;
+    }
+
+    .login-button:hover {
+      background-color: #e0a800;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(255, 193, 7, 0.4);
+    }
+
+    .login-button:active {
+      transform: translateY(0);
+      box-shadow: 0 3px 10px rgba(255, 193, 7, 0.2);
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    .social-login {
+      margin-top: 30px;
+      border-top: 1px solid #eee;
+      padding-top: 25px;
+    }
+
+    .social-login p {
+      font-size: 1em;
+      color: #666;
+      margin-bottom: 20px;
+    }
+
+    .social-icons {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+    }
+
+    .social-icon {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      font-size: 1.5em;
+      color: white;
+      text-decoration: none;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    .social-icon:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
+    }
+
+    .social-icon.google {
+      background-color: #db4437; 
+    }
+
+    .social-icon.facebook {
+      background-color: #3b5998; 
+    }
+
+    .social-icon.twitter {
+      background-color: #1da1f2; 
+    }
+
+    .signup-link {
+      margin-top: 30px;
+      font-size: 1em;
+      color: #666;
+    }
+
+    .signup-link a {
+      color: #0056a1;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s ease;
+    }
+
+    .signup-link a:hover {
+      color: #003a6e;
+      text-decoration: underline;
+    }
+
+    #popupOverlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.5);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    #popupBanner {
+      background: white;
+      padding: 20px 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+      text-align: center;
+      max-width: 350px;
+    }
+
+    #popupBanner p {
+      margin-bottom: 15px;
+      font-size: 16px;
+    }
+
+    #popupBanner button {
+      padding: 8px 16px;
+      border: none;
+      background: #ffcc00;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+  </style>
+</head> 
+<body> 
+  <div class="login-container"> 
+    <!-- admin/crud/login/phpforlogin_insert.php -->
+    <form class="login-form" action="homepage.html" method="POST"> 
+      <h2>Welcome Back!</h2> 
+      <p>Please log in to your account.</p> 
+
+      <div class="input-group"> 
+        <i class="fas fa-user"></i> 
+        <input type="text" id="username" name="usernameORemail" placeholder="Username or Email" required> 
+      </div> 
+
+      <div class="input-group"> 
+        <i class="fas fa-lock"></i> 
+        <input type="password" id="password" name="password" onkeyup="checkStrength()" placeholder="Password" required> 
+        <div id="strengthMessage"></div> 
+      </div> 
+
+      <div class="remember-me"> 
+        <input type="checkbox" id="remember"> 
+        <label for="remember">Remember Me</label> 
+        <a href="#" class="forgot-password">Forgot Password?</a> 
+      </div> 
+
+      <button type="submit" class="login-button" name="submit">Login</button> 
+
+      <div class="social-login"> 
+        <p>Or login with:</p> 
+        <div class="social-icons"> 
+          <a href="#" class="social-icon google"><i class="fab fa-google"></i></a> 
+          <a href="#" class="social-icon facebook"><i class="fab fa-facebook-f"></i></a> 
+          <a href="#" class="social-icon twitter"><i class="fab fa-twitter"></i></a> 
+        </div> 
+      </div> 
+
+      <div class="signup-link"> 
+        Don't have an account? <a href="#">Sign Up</a> 
+      </div> 
+    </form> 
+  </div> 
+
+  <script>
+    function checkStrength() {
+      const password = document.getElementById("password").value;
+      const strengthMessage = document.getElementById("strengthMessage");
+      let strength = 0;
+
+      if (password.length >= 8) strength++;
+      if (/[A-Z]/.test(password)) strength++;
+      if (/[0-9]/.test(password)) strength++;
+      if (/[^A-Za-z0-9]/.test(password)) strength++;
+
+      if (strength <= 1) {
+        strengthMessage.innerHTML = "Weak Password";
+        strengthMessage.style.color = "red";
+      } else if (strength == 2 || strength == 3) {
+        strengthMessage.innerHTML = "Medium Password";
+        strengthMessage.style.color = "orange";
+      } else {
+        strengthMessage.innerHTML = "Strong Password";
+        strengthMessage.style.color = "green";
+      }
+    }
+
+    // document.addEventListener("DOMContentLoaded", () => {
+    //   const form = document.querySelector(".login-form");
+
+    //   form.addEventListener("submit", function (event) {
+    //     event.preventDefault(); 
+
+    //     const overlay = document.createElement("div");
+    //     overlay.id = "popupOverlay";
+
+    //     const banner = document.createElement("div");
+    //     banner.id = "popupBanner";
+    //     banner.innerHTML = `
+    //       <p><strong>Success:</strong> You have successfully logged in.</p>
+    //       <button id="closeBanner">OK</button>
+    //     `;
+
+    //     overlay.appendChild(banner);
+    //     document.body.appendChild(overlay);
+
+    //     document.getElementById("closeBanner").addEventListener("click", () => {
+    //       overlay.remove();
+    //       window.location.href = "phpforlogin_insert.php";
+    //     });
+
+    //     const handleEnter = function (e) {
+    //       if (e.key === "Enter") {
+    //         overlay.remove();
+    //         window.location.href = "index.html";
+    //         document.removeEventListener("keydown", handleEnter);
+    //       }
+    //     };
+
+    //     document.addEventListener("keydown", handleEnter);
+    //   });
+    // });
+  </script>
+</body> 
+</html>

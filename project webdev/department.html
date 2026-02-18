@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Institutes at CHARUSAT</title>
+    <link rel="stylesheet" href="department.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* General Styling */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f4f7fc;
+    margin: 0;
+}
+
+/* Container holds all cards */
+.institutes-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+    max-width: 1200px;
+    margin: auto;
+}
+/* Header Styling */
+header {
+    background-color: #012970; 
+    color: white;
+    padding: 30px 20px;
+    text-align: center;
+    border-radius: 12px;
+    margin-bottom: 50px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+header hr {
+    margin-top: 15px;
+    border: 1px solid #ffffff44;
+    width: 100px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Each card box */
+.institute-card {
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    width: calc(33.33% - 30px); 
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s ease-in-out;
+    min-width: 280px;
+    margin-bottom: 30px; 
+}
+
+
+/* Hover lift effect */
+.institute-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Top image box */
+.institute-image img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain; 
+    background-color: #fff;
+}
+
+/* Info box */
+.institute-info {
+    padding: 15px 20px;
+    text-align: left;
+}
+
+.institute-info h3 {
+    font-size: 18px;
+    color: #012970;
+    margin-bottom: 10px;
+}
+
+.institute-info p {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.5;
+    margin: 5px 0;
+}
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1 align="center">Institutes at CHARUSAT</h1>
+        <hr>
+    </header>
+
+    <main class="institutes-container">
+
+        <section class="institute-card">
+            <div class="institute-image">
+                <img src="imgfold/cspitimg.png" alt="CSPIT" height="200px" width="200px">
+            </div>
+            <div class="institute-info">
+                <h3>🏫 CSPIT – Chandubhai S. Patel Institute of Technology</h3>
+                <p><strong>Programs:</strong> B.Tech, M.Tech, Ph.D.</p>
+                <p><strong>Departments:</strong> Computer Engineering, IT, Mechanical, Civil, EC, Electrical, AI-ML, etc.</p>
+                <p><strong>About:</strong> Established in 2000, it is the first institute under CHARUSAT and one of the most reputed engineering colleges in Gujarat.</p>
+            </div>
+        </section>
+
+        <section class="institute-card">
+            <div class="institute-image">
+                <img src="imgfold/depstarimg.jpg" alt="DEPSTAR" height="200px" width="200px">
+            </div>
+            <div class="institute-info">
+                <h3>🏫 DEPSTAR – Devang Patel Institute of Advance Technology and Research</h3>
+                <p><strong>Programs:</strong> B.Tech</p>
+                <p><strong>Departments:</strong> CSE, AI-ML, Cybersecurity, Data Science</p>
+                <p><strong>About:</strong> Founded in 2019, this institute focuses on advanced tech domains like AI, IoT, and Cybersecurity.</p>
+            </div>
+        </section>
+
+        <section class="institute-card">
+            <div class="institute-image">
+                <img src="imgfold/rpcpimg.jpg" alt="RPCP">
+            </div>
+            <div class="institute-info">
+                <h3>🏫 RPCP – Ramanbhai Patel College of Pharmacy</h3>
+                <p><strong>Programs:</strong> B.Pharm, M.Pharm, Ph.D.</p>
+                <p><strong>About:</strong> Established in 2004, RPCP is recognized by PCI and AICTE and offers cutting-edge pharmaceutical education.</p>
+            </div>
+        </section>
+
+        <section class="institute-card">
+            <div class="institute-image">
+                <img src="imgfold/cmpicaimg.jpg" alt="CMPICA">
+            </div>
+            <div class="institute-info">
+                <h3>🏫 CMPICA – Smt. Chandaben Mohanbhai Patel Institute of Computer Applications</h3>
+                <p><strong>Programs:</strong> BCA, B.Sc (IT), MCA, M.Sc (IT), Ph.D.</p>
+                <p><strong>About:</strong> CMPICA has been shaping IT professionals since 2002. Known for hands-on learning and development.</p>
+            </div>
+        </section>
+
+        <section class="institute-card">
+            <div class="institute-image">
+                <img src="imgfold/iiimimg.png" alt="I2IM">
+            </div>
+            <div class="institute-info">
+                <h3>🏫 I²IM – Indukaka Ipcowala Institute of Management</h3>
+                <p><strong>Programs:</strong> BBA, BA (English), MBA, Ph.D., Library Science</p>
+                <p><strong>About:</strong> Offers dual specialization MBAs and entrepreneurship-oriented learning in business and communication.</p>
+            </div>
+        </section>
+
+        <section class="institute-card">
+            <div class="institute-image">
+                <img src="imgfold/pdpiasimg.jpg" alt="PDPIAS">
+            </div>
+            <div class="institute-info">
+                <h3>🏫 PDPIAS – P.D. Patel Institute of Applied Sciences</h3>
+                <p><strong>Programs:</strong> B.Sc, M.Sc, Ph.D., PG Diploma in Data Science</p>
+                <p><strong>Streams:</strong> Physics, Chemistry, Microbiology, Biotechnology, Mathematics</p>
+                <p><strong>About:</strong> PDPIAS is strong in research and provides foundational science and data science skills.</p>
+            </div>
+        </section>
+
+        <section class="institute-card">
+            <div class="institute-image">
+                <img src="imgfold/mtinimg.jpg" alt="MTIN">
+            </div>
+            <div class="institute-info">
+                <h3>🏫 MTIN – Manikaka Topawala Institute of Nursing</h3>
+                <p><strong>Programs:</strong> GNM, B.Sc Nursing, Post Basic Nursing, M.Sc Nursing, Ph.D.</p>
+                <p><strong>About:</strong> MTIN is a leading institute for nursing education with strong practical training.</p>
+            </div>
+        </section>
+
+        <section class="institute-card">
+            <div class="institute-image">
+                <img src="imgfold/https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvs5bpMWwdUdM-V8mXuOkzaLvLJpbsWxuGYA&s" alt="ARIP">
+            </div>
+            <div class="institute-info">
+                <h3>🏫 ARIP – Ashok & Rita Patel Institute of Physiotherapy</h3>
+                <p><strong>Programs:</strong> BPT, MPT, Ph.D.</p>
+                <p><strong>About:</strong> ARIP trains physiotherapists with clinical and real-world exposure.</p>
+            </div>
+        </section>
+
+        <section class="institute-card">
+            <div class="institute-image">
+                <img src="imgfold/bdipsimg.jpg" alt="BDIPS">
+            </div>
+            <div class="institute-info">
+                <h3>🏫 BDIPS – Bapubhai DesaiBhai Patel Institute of Paramedical Sciences</h3>
+                <p><strong>Programs:</strong> Paramedical Sciences</p>
+                <p><strong>About:</strong> Offers healthcare support education including Medical Lab Technology, Radiology, etc.</p>
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>

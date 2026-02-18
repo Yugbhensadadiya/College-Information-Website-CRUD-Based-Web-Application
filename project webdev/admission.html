@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Admission Details</title>
+  <style>
+    /* Base Reset and Fonts */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background: #f2f6ff;
+      color: #333;
+      margin-left: 0px;
+    }
+
+    /* Centered Header */
+    .center {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    #contant{
+      margin-left: 15px;
+    }
+    h1 {
+      color: white;                
+      background-color: #002147;   
+      padding: 25px 25px;           
+      text-align: center;          
+      margin-bottom: 20px;  
+        
+    }
+    h2 {
+      color: #34495e;
+      margin: 30px 0 15px;
+      border-left: 5px solid #3498db;
+      padding-left: 10px;
+      font-size: 1.6rem;
+      margin-top: 40px;
+      margin-bottom: 40px;
+    }
+
+    /* Lists */
+    ul {
+      padding-left: 25px;
+      line-height: 1.8;
+      margin-bottom: 20px;
+      font-size: 18px;
+      line-height: 40px;
+    }
+
+    /* Divider */
+    hr {
+      border: none;
+      height: 2px;
+      background: #3498db;
+      width: 60%;
+      margin: 30px auto;
+    }
+
+    /* Form Styles */
+    form {
+      background-color: #fff;
+      padding: 30px;
+      border-radius: 10px;
+      max-width: 700px;
+      margin: 0 auto;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+
+    table {
+
+      width: 100%;
+      border-spacing: 25px;
+    }
+
+    td {
+      vertical-align: top;
+    }
+
+    label {
+      font-weight: bold;
+      
+    }
+
+        input[type="text"],
+        input[type="date"],
+        input[type="email"],
+        input[type="password"],
+        input[type="tel"],
+        select,
+        textarea {
+        width: 100%;
+        padding: 10px;
+        border: 2px solid #ccc;
+        border-radius: 5px;
+        font-size: 1em;
+        resize: vertical;
+        transition: 0.3s ease-in-out;
+        }
+
+    input:focus,
+    select:focus,
+    textarea:focus {
+      border-color: #3498db;
+      outline: none;
+      background-color: #f0faff;
+    }
+
+    /* Submit Button */
+    input[type="submit"] {
+      background-color: #3498db;
+      color: #fff;
+      font-weight: bold;
+      padding: 12px 24px;
+      border: none;
+      border-radius: 6px;
+      transition: background 0.3s ease;
+    }
+
+    input[type="submit"]:hover {
+      background-color: #2980b9;
+    }
+
+    /* Image Style */
+    img {
+        width: 700px;
+        display: block;
+        margin: 20px auto;
+        max-width: 100%;
+        height: auto;
+        border-radius: 10px;
+        border: 2px solid #ffe0e0;
+    }
+
+    /* Contact Section */
+    p {
+      margin-bottom: 10px;
+      font-size: 1.1rem;
+      transition:  color 0.3ms ease-in-out 0.1s ;
+    }
+    p:hover{
+        color: #007bff;
+    }
+
+    #homepage{
+        text-align: center;
+        width: 100%;
+    }
+    #homepage a{
+        color: black;
+        transition: font-size 0.5s ease-in 0.1ms;
+    }
+    #homepage a:hover{
+        font-size: 22px;
+        text-decoration: none;
+        color: #007bff;
+    }
+
+  </style>
+</head>
+
+<!-- HTML PART -->
+
+
+<body>
+  <div>
+    <h1>Admission Details</h1>
+  </div>
+  <hr width="60%">
+
+  <div id="contant">
+        <h2>Eligibility Criteria</h2>
+      <ul>
+        <li>Passed 10+2 with minimum 50% marks</li>
+        <li>Science stream preferred for technical courses</li>
+        
+      </ul>
+      <hr>
+
+      <h2>Available Courses in B.tech</h2>
+      <ul>
+        <li>B.Tech in Computer Science</li>
+        <li>B.Tech in Civil Engineering</li>
+        <li>B.Tech in Information Technology</li>
+        <li>B.TEch in Electronics and communication Engineering</li>
+        <li>B.Tech in Mechanical Engineering</li>
+        <li>B.Tech in Electrical Engineering</li>
+        <li>B.Tech in Artificial Intelligence and Machine Learning</li>
+        <li>Diploma in Electrical Engineering</li>
+      </ul>
+      <hr>
+      <div>
+        <h2>Acadamic Time-table of 2025</h2>
+        <img src="imgfold/acadamic timetable.jpg" alt="timetable" height="400px" width="300px">
+      </div>
+
+      <hr>
+
+      <h2>Apply for Admission </h2>
+      <form action="admin/crud/admission/phpforadmission_insert.php" method="post">
+        <table>
+          <tr>
+            <td><label for="name">Full Name:</label></td>
+            <td><input type="text" id="name" name="name" required></td>
+          </tr>
+          <tr>
+            <td><label for="dob">Date of Birth:</label></td>
+            <td><input type="date" id="dob" name="dob" required></td>
+          </tr>
+          <tr>
+            <td><label for="email">Email ID:</labael></td>
+            <td>
+              <input type="email" id="email" name="email" required>
+              <div id="emailMsg" class="message"></div>
+            </td>
+          </tr>
+
+          <tr>
+            <td><label for="Pass">Password :</label></td>
+            <td>
+              <input type="password" id="Pass" name="password" onkeyup="CheckStrength()" placeholder="Password" required>
+              <div id="passMsg" class="message"></div>
+            </td>
+          </tr>
+          <tr>
+            <td><label for="phone">Phone Number:</label></td>
+            <td><input type="tel" id="phone" name="phone" required></td>
+          </tr>
+          <tr>
+            <td><label for="course">Select Course:</label></td>
+            <td>
+              <select id="course" name="course" required>
+                <option value="">--Select course--</option>
+                <option value="cse">B.Tech - CSE</option>
+                <option value="civil">B.Tech - CE</option>
+                <option value="it">B.Tech - IT</option>
+                <option value="ec">B.Tech - EC</option>
+                <option value="ee">B.Tech - EE</option>
+                <option value="mech">B.Tech - Mechanical</option>
+                <option value="aiml">B.Tech - AIML</option>
+              </select>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <label for="meritrank">Marit rank : </label>
+            </td>
+            <td>
+              <input type="text" name="maritrank" id="maritrank">
+            </td>
+          </tr>
+          <tr>
+            <td><label for="message">Additional Message:</label></td>
+            <td><textarea id="message" name="message" rows="4" cols="30"></textarea></td>
+          </tr>
+          <tr>
+            <td colspan="2" align="center">
+              <input type="submit" value="Submit Application" name="submit">
+            </td>
+          </tr>
+        </table>
+      </form>
+      <hr>
+      <h2>Contact Information</h2>
+      <p>Email: admissions@example.edu</p>
+      <p>Phone: +91-9876543210</p>
+      <hr>
+      <div id="homepage"><p><a href="index.html"><i class="fa-solid fa-house"></i> Home Page</a></p></div>
+
+  </div>
+<script>
+  
+function CheckStrength() {
+  const password = document.getElementById("Pass").value;
+  const strengthMessage = document.getElementById("passMsg");
+  let strength = 0;
+
+  if (password.length >= 8) strength++;
+  if (/[A-Za-z]/.test(password)) strength++;
+  if (/[0-9]/.test(password)) strength++;
+  if (/[^A-Za-z0-9]/.test(password)) strength++;
+
+  if (strength <= 1) {
+    strengthMessage.innerHTML = "Weak Password";
+    strengthMessage.style.color = "red";
+  } else if (strength == 2 || strength == 3) {
+    strengthMessage.innerHTML = "Medium Password";
+    strengthMessage.style.color = "orange";
+  } else {
+    strengthMessage.innerHTML = "Strong Password";
+    strengthMessage.style.color = "green";
+  }
+}
+
+document.getElementById("email").addEventListener("input", validateEmail);
+
+function validateEmail() {
+  const email = document.getElementById("email").value;
+  const emailMsg = document.getElementById("emailMsg");
+
+  const pattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+  if (pattern.test(email)) {
+    emailMsg.innerHTML = "Valid Email";
+    emailMsg.style.color = "green";
+  } else {
+    emailMsg.innerHTML = "Invalid Email";
+    emailMsg.style.color = "red";
+  }
+}
+</script>
+  
+</body>
+</html>

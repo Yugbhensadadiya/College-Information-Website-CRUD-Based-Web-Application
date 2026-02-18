@@ -1,0 +1,197 @@
+:root {
+    --primary-color: #3498db;
+    --secondary-color: #2c3e50;
+    --accent-color: #ecf0f1;
+    --light-grey: #f9f9f9;
+    --dark-grey: #bdc3c7;
+}
+
+/* ==== General Styles ==== */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--accent-color);
+    color: var(--secondary-color);
+    padding: 30px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+h2 {
+    text-align: center;
+    color: var(--primary-color);
+    font-size: 2.2em;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* ==== Table Styles ==== */
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 40px 0;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    background-color: #fff;
+}
+
+table thead tr {
+    background: linear-gradient(45deg, var(--primary-color), #2980b9);
+    color: #ffffff;
+}
+
+table th,
+table td {
+    padding: 18px 25px;
+    text-align: left;
+    border: none;
+}
+
+table th {
+    font-weight: 700;
+}
+
+table tbody tr {
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+table tbody tr:nth-child(odd) {
+    background-color: var(--light-grey);
+}
+
+table tbody tr:hover {
+    transform: scale(1.01);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    background-color: #eaf6ff;
+}
+
+table tbody tr:last-child {
+    border-bottom: none;
+}
+
+/* Keep action buttons aligned */
+td:last-child {
+    white-space: nowrap;
+}
+
+/* ==== Action Buttons ==== */
+.action-btn {
+    display: inline-block;
+    padding: 8px 14px;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-decoration: none;
+    margin: 0 4px;
+    vertical-align: middle;
+    transition: transform .15s ease, box-shadow .15s ease, opacity .15s ease;
+}
+
+/* Edit (Green Button) */
+.edit-btn {
+    background: linear-gradient(135deg, #2ecc71 0%, #27ae60 100%);
+    color: #fff;
+    box-shadow: 0 6px 14px rgba(39, 174, 96, 0.12);
+}
+.edit-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 22px rgba(39, 174, 96, 0.18);
+}
+
+/* Delete (Red Button) */
+.delete-btn {
+    background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+    color: #fff;
+    box-shadow: 0 6px 14px rgba(192, 57, 43, 0.12);
+}
+.delete-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 22px rgba(192, 57, 43, 0.18);
+}
+/* === Action buttons === */
+.action-btn {
+    display: inline-block;
+    padding: 8px 14px;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-decoration: none;
+    margin: 0 6px;
+    vertical-align: middle;
+    transition: transform .15s ease, box-shadow .15s ease, opacity .15s ease;
+    color: #fff;
+}
+
+/* Edit button (green) */
+.edit-btn {
+    background: linear-gradient(135deg, #2ecc71, #27ae60);
+    box-shadow: 0 4px 10px rgba(39,174,96,0.2);
+}
+.edit-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 16px rgba(39,174,96,0.3);
+}
+
+/* Delete button (red) */
+.delete-btn {
+    background: linear-gradient(135deg, #e74c3c, #c0392b);
+    box-shadow: 0 4px 10px rgba(192,57,43,0.2);
+}
+.delete-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 16px rgba(192,57,43,0.3);
+}
+
+/* Keep both buttons in one line */
+td:last-child {
+    white-space: nowrap;
+}
+
+
+/* ==== Responsive Design ==== */
+@media (max-width: 768px) {
+    table, thead, tbody, th, td, tr {
+        display: block;
+    }
+
+    thead tr {
+        position: absolute;
+        top: -9999px;
+        left: -9999px;
+    }
+
+    tr {
+        border: 1px solid var(--dark-grey);
+        margin-bottom: 15px;
+        border-radius: 8px;
+        padding: 10px;
+    }
+
+    td {
+        border: none;
+        border-bottom: 1px solid var(--dark-grey);
+        position: relative;
+        padding-left: 50%;
+        text-align: right;
+    }
+
+    td:before {
+        content: attr(data-label);
+        position: absolute;
+        left: 10px;
+        width: calc(50% - 20px);
+        padding-right: 10px;
+        white-space: nowrap;
+        text-align: left;
+        font-weight: bold;
+    }
+
+    /* Buttons stack nicely on small screens */
+    .action-btn {
+        display: inline-block;
+        margin: 8px 4px 0 0;
+        width: auto;
+    }
+}
